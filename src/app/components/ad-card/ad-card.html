@@ -1,1 +1,11 @@
-<p>ad-card works!</p>
+<div class="card" [routerLink]="['/ad', ad.id]">
+  <div class="card-image">
+    <img [src]="ad.image" [alt]="ad.title" />
+  </div>
+  <div class="card-info">
+    <p class="price">₹ {{ ad.price | number }}</p>
+    <h3 class="title">{{ ad.title }}</h3>
+    <p class="location">📍 {{ ad.location }}</p>
+    <p class="category">{{ ad.category }}</p>
+  </div>
+</div>

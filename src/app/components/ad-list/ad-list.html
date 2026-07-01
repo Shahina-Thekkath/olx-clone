@@ -1,1 +1,8 @@
-<p>ad-list works!</p>
+<div class="ad-list-container">
+  <h2 class="section-title">Fresh Recommendations</h2>
+  <div class="ad-grid">
+    @for (ad of ads; track ad.id) {
+      <app-ad-card [ad]="ad"></app-ad-card>
+    }
+  </div>
+</div>

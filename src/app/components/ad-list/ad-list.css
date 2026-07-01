@@ -1,0 +1,30 @@
+.ad-list-container {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #002f34;
+  margin-bottom: 16px;
+}
+
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .ad-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .ad-grid {
+    grid-template-columns: 1fr;
+  }
+}
