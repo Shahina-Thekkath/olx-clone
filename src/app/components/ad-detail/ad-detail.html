@@ -1,1 +1,21 @@
-<p>ad-detail works!</p>
+<div class="detail-container">
+  @if (ad) {
+    <div class="detail-card">
+      <img [src]="ad.image" [alt]="ad.title" class="detail-image" />
+      <div class="detail-info">
+        <span class="category-badge">{{ ad.category }}</span>
+        <h1 class="detail-title">{{ ad.title }}</h1>
+        <p class="detail-price">₹ {{ ad.price | number }}</p>
+        <p class="detail-description">{{ ad.description }}</p>
+        <div class="detail-meta">
+          <p>📍 {{ ad.location }}</p>
+          <p>🗓️ {{ ad.postedDate | date:'mediumDate' }}</p>
+        </div>
+        <button class="contact-btn">Contact Seller</button>
+        <a routerLink="/" class="back-link">← Back to listings</a>
+      </div>
+    </div>
+  } @else {
+    <p class="not-found">Ad not found!</p>
+  }
+</div>
